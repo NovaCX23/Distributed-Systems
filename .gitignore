@@ -1,0 +1,6 @@
+# fisiere generate de Windows
+desktop.ini
+Thumbs.db
+
+# binare din go build
+*.exe

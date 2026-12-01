@@ -8,7 +8,7 @@ func main() {
 	var index int
 	fmt.Scanf("%d", &index)
 
-	if 0 < index && index < len(v) {
+	if 0 <= index && index < len(v) {
 		v = append(v[:index], v[index+1:]...)
 	}
 

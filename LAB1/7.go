@@ -7,9 +7,10 @@ import (
 )
 
 func main() {
-	file, err := os.Open("ex7.txt")
+	file, err := os.Open("input7.txt")
 	if err != nil {
 		fmt.Println(err)
+		return
 	}
 	defer file.Close()
 	scanner := bufio.NewScanner(file)
@@ -21,8 +22,6 @@ func main() {
 		word := scanner.Text()
 		words = append(words, word)
 	}
-	//fmt.Println(words)
-	// De fiecare data , verificam daca citirea s-a finalizat cu succes
 	err = scanner.Err()
 	if err != nil {
 		fmt.Println("Eroare la citire: ", err)

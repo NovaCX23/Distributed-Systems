@@ -32,7 +32,7 @@ func nodeGraph(id int, in []<-chan int, out []chan<- int, rounds int, wg *sync.W
 }
 
 func main() {
-	// graf cu 4 noduri -> diam max 4
+	// diam <= n - 1 = 3, deci 4 runde sunt suficiente
 	rounds := 4
 
 	c01 := make(chan int, 1)

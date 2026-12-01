@@ -20,5 +20,5 @@ func main() {
 	for i := range v {
 		fmt.Printf("%d ", v[i])
 	}
-
+	fmt.Println()
 }
