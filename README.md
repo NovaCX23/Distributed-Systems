@@ -16,6 +16,7 @@ propriul folder, cu enunțul (PDF), codul și un README cu un breviar teoretic s
 | [6](LAB6) | Defecte crash | FloodSet s-robust |
 | [7](LAB7) | Defecte bizantine | ByzFlood (variantă de Phase King) |
 | [8](LAB8) | Memorie partajată | protocoalele Remote-write și Local-write |
+| [9](LAB9) | Editare colaborativă | Operational Transformation cu server central |
 
 ## Firul roșu
 
